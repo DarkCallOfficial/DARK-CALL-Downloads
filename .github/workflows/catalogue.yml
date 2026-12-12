@@ -38,7 +38,7 @@ jobs:
               def redirect_request(self, *args):
                   raise URLError("Redirection hors du serveur public refusée.")
 
-          base = "https://darkcall-iw8.tail9d1e98.ts.net/catalogue/"
+          base = "https://darkcallofficial.alwaysdata.net/catalogue/"
           client = build_opener(SansRedirection())
           racine = Path("catalogue")
           manifeste = racine / "manifest.json"
@@ -76,7 +76,7 @@ jobs:
               with client.open(base + "manifest.json", timeout=15) as flux:
                   contenu = flux.read(8 * 1024**2 + 1)
           except (OSError, TimeoutError):
-              print("Serveur local indisponible. Le miroir actuel reste disponible.")
+              print("Catalogue hébergé indisponible. Le miroir actuel reste disponible.")
               raise SystemExit(0)
           assert len(contenu) <= 8 * 1024**2
           revision, objets = decrire(contenu)
