@@ -11,7 +11,7 @@ concurrency:
 
 jobs:
   catalogue:
-    if: github.repository == 'Noryx202/DARK-CALL-Downloads' && github.ref == 'refs/heads/main'
+    if: github.repository_id == '1475120463' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 6
     permissions:
