@@ -1,7 +1,7 @@
 {
   "format": 2,
   "application": "dark-call",
-  "revision": 15,
+  "revision": 16,
   "game": {
     "id": "iw8",
     "name": "IW8 Warzone",
@@ -37,6 +37,28 @@
       "replaces": [],
       "dependencies": [],
       "conflicts": []
+    },
+    {
+      "id": "darkcall-bots-iw8",
+      "game": "iw8",
+      "title": "Bots IW8 — Difficultés et rôles",
+      "description": "Affrontez des bots aux comportements variés en partie privée sur IW8 Warzone 1 (1.64.5). Quatre difficultés et six rôles : Campeur, Rusher, Sniper, Flanker, Support et Équilibré.\n\nLa difficulté et les fréquences sont réglables dans CONFIG, en tête d’iw10.gsc. Si les scripts BR95 Better Bot sont installés à part, archivez-les hors de custom_scripts avant de lancer la partie pour éviter deux IA concurrentes.\n\nAdapté d’iw10 par cilism et enviuz, avec des éléments des scripts BR95.",
+      "version": "1.0.0",
+      "changelog": "Visée affinée en Normal, profils par difficulté, préférences d’armes et mouvements distincts. Le Support privilégie les soins. Dépôt d’argent à la mort selon la table de la carte.",
+      "image": null,
+      "files": [
+        {
+          "path": "iw10.gsc",
+          "url": "mods/iw8/darkcall-bots-iw8/b36542f2d2693b443272a8a912069d2b9efe5d1e8410d7c91df81fa3092dcbdc/iw10.gsc",
+          "sha256": "b36542f2d2693b443272a8a912069d2b9efe5d1e8410d7c91df81fa3092dcbdc",
+          "bytes": 189350
+        }
+      ],
+      "replaces": [],
+      "dependencies": [],
+      "conflicts": [
+        "bot"
+      ]
     }
   ],
   "app_update": {
