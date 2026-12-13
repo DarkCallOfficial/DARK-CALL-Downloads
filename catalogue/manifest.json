@@ -1,7 +1,7 @@
 {
   "format": 2,
   "application": "dark-call",
-  "revision": 16,
+  "revision": 26,
   "game": {
     "id": "iw8",
     "name": "IW8 Warzone",
@@ -14,35 +14,17 @@
     },
     {
       "id": "bot",
-      "game": "iw8",
-      "title": "Bot",
-      "description": "",
-      "version": "0.1",
-      "changelog": "",
-      "image": null,
-      "files": [
-        {
-          "path": "Bots.gsc",
-          "url": "mods/iw8/bot/229c4551bfd79a31b98d39e247910ad7b40b57e7ff48c4cb0e5891c4af2a6218/Bots.gsc",
-          "sha256": "229c4551bfd79a31b98d39e247910ad7b40b57e7ff48c4cb0e5891c4af2a6218",
-          "bytes": 2977
-        },
-        {
-          "path": "iw10.gsc",
-          "url": "mods/iw8/bot/b03e83cc856ef9f64e3578322cfa1a536fe9b97306aab9304fcb462574078175/iw10.gsc",
-          "sha256": "b03e83cc856ef9f64e3578322cfa1a536fe9b97306aab9304fcb462574078175",
-          "bytes": 208908
-        }
-      ],
-      "replaces": [],
-      "dependencies": [],
-      "conflicts": []
+      "retirer": true
+    },
+    {
+      "id": "l",
+      "retirer": true
     },
     {
       "id": "darkcall-bots-iw8",
       "game": "iw8",
-      "title": "Bots IW8 — Difficultés et rôles",
-      "description": "Affrontez des bots aux comportements variés en partie privée sur IW8 Warzone 1 (1.64.5). Quatre difficultés et six rôles : Campeur, Rusher, Sniper, Flanker, Support et Équilibré.\n\nLa difficulté et les fréquences sont réglables dans CONFIG, en tête d’iw10.gsc. Si les scripts BR95 Better Bot sont installés à part, archivez-les hors de custom_scripts avant de lancer la partie pour éviter deux IA concurrentes.\n\nAdapté d’iw10 par cilism et enviuz, avec des éléments des scripts BR95.",
+      "title": "Bots",
+      "description": "Affrontez des bots aux comportements variés en partie privée sur IW8 Warzone 1 (1.64.5). Quatre difficultés et six rôles : Campeur, Rusher, Sniper, Flanker, Support et Équilibré.",
       "version": "1.0.0",
       "changelog": "Visée affinée en Normal, profils par difficulté, préférences d’armes et mouvements distincts. Le Support privilégie les soins. Dépôt d’argent à la mort selon la table de la carte.",
       "image": null,
@@ -56,9 +38,7 @@
       ],
       "replaces": [],
       "dependencies": [],
-      "conflicts": [
-        "bot"
-      ]
+      "conflicts": []
     }
   ],
   "app_update": {
