@@ -1,0 +1,61 @@
+{
+  "format": 1,
+  "application": "dark-call",
+  "game": "bo7-lumen",
+  "revision": 1,
+  "mods": [
+    {
+      "id": "bo7-bots-solo",
+      "title": "Bots Solo",
+      "version": "1.0.1",
+      "description": "Des bots plus vivants pour tes Battle Royale et tes Résurgences en solo sur BO7 Lumen. Ils sautent, glissent, se couchent et font des pas de côté selon leur niveau et leur style. Les campeurs changent d’angle après une élimination. Ils réagissent aux scans, aux parachutes et aux objectifs, mais fuient d’abord le gaz.\nIl te faut Warzone Offline+ v1.5. Ce mod adapte tes propres fichiers : sa page t’explique comment faire.",
+      "changelog": "En grand salon, les campeurs des niveaux 2 à 4 ont le temps de changer d’angle après une élimination.",
+      "page": "https://github.com/DarkCallOfficial/DARK-CALL-Downloads/releases/tag/bo7-bots-solo-1.0.1",
+      "files": []
+    },
+    {
+      "id": "bo7-custom-camos",
+      "title": "Custom Camos",
+      "version": "1.0",
+      "description": "Un menu CUSTOM CAMOS dans l’armurerie de BO7 Lumen, avec 9 collections et 47 cases : Cosmic, Night Shift, Reactor, Overdrive, Spectrum, Static, Relic, Monochrome et Crossover.\nIl utilise les camos déjà dans ton jeu et ne débloque rien. Les cases visibles dépendent de ton arme et de ton profil.\nVa dans Armurerie, choisis ton arme, puis Personnaliser, Camos et CUSTOM CAMOS.",
+      "changelog": "Première version. Le launcher pose le menu. Pour créer tes propres camos avec l’Atelier 3D, prends le pack complet sur sa page.",
+      "page": "https://github.com/DarkCallOfficial/DARK-CALL-Downloads/releases/tag/bo7-custom-camos-1.0",
+      "files": [
+        {
+          "path": "custom_camos_data_post.lua",
+          "url": "mods/bo7-custom-camos/c6f2ff2ec376852a29baca9fb130a925e6b96071082ef788db4d4e5e8343543e/custom_camos_data_post.lua",
+          "sha256": "c6f2ff2ec376852a29baca9fb130a925e6b96071082ef788db4d4e5e8343543e",
+          "bytes": 15245
+        },
+        {
+          "path": "lumen_legacy_camos_post.lua",
+          "url": "mods/bo7-custom-camos/ce6d72841bd7f8227b04ecc0cf520f191016328807688c0320450b833a5ed412/lumen_legacy_camos_post.lua",
+          "sha256": "ce6d72841bd7f8227b04ecc0cf520f191016328807688c0320450b833a5ed412",
+          "bytes": 169796
+        }
+      ]
+    },
+    {
+      "id": "bo7-favorite-weapons",
+      "title": "Favorite Weapons",
+      "version": "1.0",
+      "description": "Garde tes classes préférées à portée de main dans l’armurerie Warzone de BO7 Lumen. Mets une étoile sur une classe, range-la dans un catalogue à ton nom, puis filtre par catégorie et par jeu : BO7, BO6, MW3 ou MW2.\nEQUIP et GUNSMITH restent à un clic. Tes catalogues sont gardés dans ton profil local.",
+      "changelog": "Première version. Avant de quitter le jeu, attends que « Saving catalog... » disparaisse.",
+      "page": "https://github.com/DarkCallOfficial/DARK-CALL-Downloads/releases/tag/bo7-favorite-weapons-1.0",
+      "files": [
+        {
+          "path": "favorite_catalog_data_post.lua",
+          "url": "mods/bo7-favorite-weapons/ed40603718a6eed6920a7dad6ebd3b9cb51198904884f59b14e328667ef880ee/favorite_catalog_data_post.lua",
+          "sha256": "ed40603718a6eed6920a7dad6ebd3b9cb51198904884f59b14e328667ef880ee",
+          "bytes": 12866
+        },
+        {
+          "path": "favorite_weapons_post.lua",
+          "url": "mods/bo7-favorite-weapons/71d63e3698087c9935fa917e008e2aa31d0a9043ff318adbeabfcec1984f0614/favorite_weapons_post.lua",
+          "sha256": "71d63e3698087c9935fa917e008e2aa31d0a9043ff318adbeabfcec1984f0614",
+          "bytes": 44948
+        }
+      ]
+    }
+  ]
+}
