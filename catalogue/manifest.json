@@ -1,7 +1,7 @@
 {
   "format": 2,
   "application": "dark-call",
-  "revision": 26,
+  "revision": 28,
   "game": {
     "id": "iw8",
     "name": "IW8 Warzone",
@@ -24,16 +24,16 @@
       "id": "darkcall-bots-iw8",
       "game": "iw8",
       "title": "Bots",
-      "description": "Affrontez des bots aux comportements variés en partie privée sur IW8 Warzone 1 (1.64.5). Quatre difficultés et six rôles : Campeur, Rusher, Sniper, Flanker, Support et Équilibré.",
-      "version": "1.0.0",
-      "changelog": "Visée affinée en Normal, profils par difficulté, préférences d’armes et mouvements distincts. Le Support privilégie les soins. Dépôt d’argent à la mort selon la table de la carte.",
+      "description": "Affrontez des bots aux comportements variés en partie privée sur IW8 Warzone 1 (1.64.5). Bots disponibles sur Rebirth Island seulement. Quatre difficultés et sept rôles : Fonceur, Démon, Campeur, Sniper, Flanker, Support et Équilibré.",
+      "version": "1.2.1",
+      "changelog": "Bots sur Rebirth Island seulement : sur les autres cartes, la partie démarre sans bots. Un bot déjà en combat répond si tu lui tires dessus, les rôles se voient en jeu et le Démon est nouveau. Un bot ne poursuit plus un joueur parti au Goulag, ne reste plus planté devant un mur ou un toit, et la réanimation suit celle du jeu. En essai, coupés pour le moment : vraies armes, bruits, plaques, repli à couvert, grenades et argent.",
       "image": null,
       "files": [
         {
           "path": "iw10.gsc",
-          "url": "mods/iw8/darkcall-bots-iw8/b36542f2d2693b443272a8a912069d2b9efe5d1e8410d7c91df81fa3092dcbdc/iw10.gsc",
-          "sha256": "b36542f2d2693b443272a8a912069d2b9efe5d1e8410d7c91df81fa3092dcbdc",
-          "bytes": 189350
+          "url": "mods/iw8/darkcall-bots-iw8/5c90f253ba3311d91c5fc4634d6583a21659fd20dfd52ddd50b95f11bae69db2/iw10.gsc",
+          "sha256": "5c90f253ba3311d91c5fc4634d6583a21659fd20dfd52ddd50b95f11bae69db2",
+          "bytes": 277251
         }
       ],
       "replaces": [],
