@@ -2,7 +2,7 @@
 
 Des Battle Royale classés dans IW8 Warzone 1 (1.64.5), avec des points et un classement.
 
-**Version 1.2.2**
+**Version 1.3.0**
 
 ## Ce que fait le mod
 
@@ -13,8 +13,9 @@ Des Battle Royale classés dans IW8 Warzone 1 (1.64.5), avec des points et un cl
 
 ## Quoi de neuf
 
-- Les places, les dernières éliminations et les départs en cours de partie sont mieux comptés.
-- Le jeu te prévient si ton tag Ranked manque.
+- Ta division et tes points s’affichent en direct pendant la partie.
+- Le menu a maintenant **Classement**, **Mes parties**, **Mon rang** et **Réglages**.
+- En Résurgence Solo, tu reviens en jeu après une mort.
 
 ## Installer et retirer
 
@@ -26,7 +27,7 @@ Pour l’enlever, ferme IW8 et clique sur **Désinstaller** au même endroit.
 
 **À savoir.** Installe aussi **DARK CALL · Accueil Warzone** pour avoir le menu Ranked. Pour que tes points arrivent sur ton compte, copie ton tag Ranked dans la page **Classement** du launcher et mets-le comme tag de clan dans le jeu.
 
-Cette version n’a pas encore été essayée dans une vraie partie. Si quelque chose ne va pas, clique sur **Signaler un bug** sur la carte du mod dans le launcher.
+Cette version a été essayée le 31 décembre 2026 dans des parties raccourcies avec des bots. Si quelque chose ne va pas, clique sur **Signaler un bug** sur la carte du mod dans le launcher.
 
 [Tous les mods IW8](../README.md) · [Page de DARK CALL](https://github.com/DarkCallOfficial/DARK-CALL-Downloads)
 
