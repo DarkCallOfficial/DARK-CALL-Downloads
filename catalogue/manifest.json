@@ -1,7 +1,7 @@
 {
   "format": 2,
   "application": "dark-call",
-  "revision": 28,
+  "revision": 32,
   "game": {
     "id": "iw8",
     "name": "IW8 Warzone",
@@ -34,6 +34,86 @@
           "url": "mods/iw8/darkcall-bots-iw8/5c90f253ba3311d91c5fc4634d6583a21659fd20dfd52ddd50b95f11bae69db2/iw10.gsc",
           "sha256": "5c90f253ba3311d91c5fc4634d6583a21659fd20dfd52ddd50b95f11bae69db2",
           "bytes": 277251
+        }
+      ],
+      "replaces": [],
+      "dependencies": [],
+      "conflicts": []
+    },
+    {
+      "id": "darkcall-bilan-de-partie-iw8",
+      "game": "iw8",
+      "title": "Bilan de partie",
+      "description": "À la fin d’une partie privée de Battle Royale sur IW8 Warzone 1 (1.64.5), chaque joueur voit son bilan : précision, tirs à la tête, plus long tir et dégâts.",
+      "version": "0.3.0",
+      "changelog": "Bêta. Le bilan s’affiche à gauche de l’écran et se cache pendant la kill cam finale. Éteint en Ranked et en partie publique.",
+      "image": null,
+      "files": [
+        {
+          "path": "darkcall_bilan.gsc",
+          "url": "mods/iw8/darkcall-bilan-de-partie-iw8/5f7a5de8d87b53acce1bda5837bd7d40aebb22465e6c2dbe6def2d359027da11/darkcall_bilan.gsc",
+          "sha256": "5f7a5de8d87b53acce1bda5837bd7d40aebb22465e6c2dbe6def2d359027da11",
+          "bytes": 9233
+        }
+      ],
+      "replaces": [],
+      "dependencies": [],
+      "conflicts": []
+    },
+    {
+      "id": "darkcall-defis-en-jeu-iw8",
+      "game": "iw8",
+      "title": "Défis en jeu",
+      "description": "En partie privée de Battle Royale sur IW8 Warzone 1 (1.64.5), tes défis s’affichent au début de la partie, puis « Mission accomplie » apparaît quand tu en réussis un. Les défis du jour viennent du mod Progression. Le prochain camo de la saison s’affiche aussi quand le launcher connaît ton total.",
+      "version": "0.3.2",
+      "changelog": "Bêta, affichage pas encore vérifié en vraie partie. Tes défis s’affichent 12 secondes au début, puis « Mission accomplie » apparaît quand tu en réussis un. Éteint en Ranked et en partie publique.",
+      "image": null,
+      "files": [
+        {
+          "path": "darkcall_defis.gsc",
+          "url": "mods/iw8/darkcall-defis-en-jeu-iw8/541d21f5beb87c6b98422472b2eb7e59fb11d1238cc9311985b70c219ba704ce/darkcall_defis.gsc",
+          "sha256": "541d21f5beb87c6b98422472b2eb7e59fb11d1238cc9311985b70c219ba704ce",
+          "bytes": 20356
+        }
+      ],
+      "replaces": [],
+      "dependencies": [],
+      "conflicts": []
+    },
+    {
+      "id": "darkcall-dernier-kill-iw8",
+      "game": "iw8",
+      "title": "Carte du dernier kill",
+      "description": "À la fin d’une partie privée de Battle Royale sur IW8 Warzone 1 (1.64.5), une petite carte montre le dernier kill : qui a gagné, avec quelle arme et à quelle distance.",
+      "version": "0.1.4",
+      "changelog": "Bêta. La carte laisse la place à la kill cam finale, et son retour suit l’écran de fin. Éteinte en Ranked et en partie publique.",
+      "image": null,
+      "files": [
+        {
+          "path": "darkcall_lastkill.gsc",
+          "url": "mods/iw8/darkcall-dernier-kill-iw8/ea22fa8d10e311f78d394516202694dfb92611248b2a804d66a6f81a8741d40a/darkcall_lastkill.gsc",
+          "sha256": "ea22fa8d10e311f78d394516202694dfb92611248b2a804d66a6f81a8741d40a",
+          "bytes": 25295
+        }
+      ],
+      "replaces": [],
+      "dependencies": [],
+      "conflicts": []
+    },
+    {
+      "id": "darkcall-kill-cam-iw8",
+      "game": "iw8",
+      "title": "Kill cam finale",
+      "description": "À la fin d’une partie privée de Battle Royale sur IW8 Warzone 1 (1.64.5), tout le monde revoit le dernier kill au ralenti, juste avant la cinématique de victoire.",
+      "version": "0.1.0",
+      "changelog": "Bêta. Première version. Le dernier kill est rejoué avant la cinématique de victoire. Éteinte en Ranked et en partie publique.",
+      "image": null,
+      "files": [
+        {
+          "path": "darkcall_killcam.gsc",
+          "url": "mods/iw8/darkcall-kill-cam-iw8/6026deeb33f9e5bf770872ba3dd00b904e69da164b96a9da4110bb54c9db1a9b/darkcall_killcam.gsc",
+          "sha256": "6026deeb33f9e5bf770872ba3dd00b904e69da164b96a9da4110bb54c9db1a9b",
+          "bytes": 18359
         }
       ],
       "replaces": [],
