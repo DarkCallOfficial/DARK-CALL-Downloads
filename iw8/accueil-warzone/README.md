@@ -2,7 +2,7 @@
 
 Un nouvel accueil pour IW8 Warzone 1 (1.64.5), avec les modes en un clic.
 
-**Version 1.0.20**
+**Version 1.0.21**
 
 ## Ce que fait le mod
 
@@ -13,7 +13,9 @@ Un nouvel accueil pour IW8 Warzone 1 (1.64.5), avec les modes en un clic.
 
 ## Quoi de neuf
 
-Ton choix Ranked reste en place jusqu’à la partie, et le salon affiche s’il est classé ou en entraînement.
+- Nouvelle intro DARK CALL au lancement du jeu.
+- La carte, la taille d’équipe et le mode que tu choisis sont vraiment appliqués au salon.
+- Un salon quitté puis rouvert garde sa carte et son mode.
 
 ## Installer et retirer
 
@@ -23,7 +25,7 @@ Ton choix Ranked reste en place jusqu’à la partie, et le salon affiche s’il
 
 Pour l’enlever, ferme IW8 et clique sur **Désinstaller** au même endroit.
 
-Cette version n’a pas encore été essayée dans une vraie partie. Si quelque chose ne va pas, clique sur **Signaler un bug** sur la carte du mod dans le launcher.
+Cette version a été essayée le 31 décembre 2026 dans des parties raccourcies avec des bots. Si quelque chose ne va pas, clique sur **Signaler un bug** sur la carte du mod dans le launcher.
 
 [Tous les mods IW8](../README.md) · [Page de DARK CALL](https://github.com/DarkCallOfficial/DARK-CALL-Downloads)
 
